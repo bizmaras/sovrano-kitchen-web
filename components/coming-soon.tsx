@@ -20,10 +20,10 @@ export function ComingSoon() {
 
         <div className="rise relative flex flex-col items-center gap-9 lg:gap-12">
           <Image
-            src="/logo.svg"
+            src="/logo.png"
             alt="Sovrano — Gourmet Kitchen, Pizza, Breakfast, Pro Catering"
-            width={537}
-            height={605}
+            width={6000}
+            height={6000}
             priority
             className="h-auto w-[220px] sm:w-[280px] lg:w-[340px] xl:w-[380px]"
           />
