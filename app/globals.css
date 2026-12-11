@@ -57,4 +57,68 @@ body {
   .rise {
     animation: none;
   }
+
+  .intro-overlay,
+  .intro-panel,
+  .intro-overlay-exit,
+  .intro-panel-exit {
+    animation: none;
+  }
+}
+
+@keyframes intro-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes intro-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes intro-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes intro-sink {
+  from {
+    opacity: 1;
+    transform: none;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(8px) scale(0.99);
+  }
+}
+
+.intro-overlay {
+  animation: intro-fade 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.intro-panel {
+  animation: intro-rise 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.intro-overlay-exit {
+  animation: intro-fade-out 0.7s cubic-bezier(0.4, 0, 0.2, 1) both;
+  pointer-events: none;
+}
+
+.intro-panel-exit {
+  animation: intro-sink 0.7s cubic-bezier(0.4, 0, 0.2, 1) both;
 }
