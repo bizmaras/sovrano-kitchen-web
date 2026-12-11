@@ -265,13 +265,13 @@ export function IntroVideo() {
           aria-labelledby={titleId}
           tabIndex={-1}
           onKeyDown={onDialogKeyDown}
-          className={`intro-overlay fixed inset-0 z-50 flex items-center justify-center bg-charcoal/92 p-3 sm:p-6 lg:p-10 ${
+          className={`intro-overlay fixed inset-0 z-50 flex items-center justify-center bg-charcoal p-3 sm:p-6 lg:p-10 ${
             exiting ? "intro-overlay-exit" : ""
           }`}
         >
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 olive-depth opacity-40"
+            className="pointer-events-none absolute inset-0 olive-depth opacity-50"
           />
           <div
             aria-hidden="true"
