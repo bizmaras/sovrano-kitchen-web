@@ -72,10 +72,29 @@ app/
   icon.svg          # favicon (flame mark)
 components/
   coming-soon.tsx   # split-screen landing page
+  intro-video.tsx   # first-visit intro video modal (+ rewatch control)
   launch-home.tsx   # placeholder for the full site
   icons.tsx         # inline Instagram / Facebook / pin icons
 lib/config.ts       # COMING_SOON_MODE flag + site config
-public/logo.svg     # Sovrano logo (vector)
+public/logo.png     # Sovrano logo
+public/videos/
+  sovrano-intro.mp4           # brand intro (committed, ~6.7 MB)
+  sovrano-intro-poster.jpg    # static poster for reduced-motion / preload
+```
+
+## Intro video
+
+On first visit (when motion is allowed), a near full-viewport overlay plays
+`public/videos/sovrano-intro.mp4` once — muted autoplay with unmute. Brand name
+stays visible above the player; **Skip** unlocks at ~6.5s (after the on-video
+mark). When the clip ends, the overlay fades into Coming Soon (no loop).
+“Seen” is stored in `localStorage` under `sovrano-intro-seen`. A small
+**Watch intro** control remains for returning visitors (Skip available immediately
+on rewatch).
+
+`prefers-reduced-motion: reduce` skips the first-visit overlay entirely (page
+loads normally); opening via **Watch intro** shows the poster with an explicit
+Play control instead of autoplay.
 ```
 
 ## Brand palette

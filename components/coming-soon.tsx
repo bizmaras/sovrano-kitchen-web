@@ -1,10 +1,13 @@
 import Image from "next/image";
 import { site } from "@/lib/config";
 import { FacebookIcon, InstagramIcon, PinIcon } from "@/components/icons";
+import { IntroVideo } from "@/components/intro-video";
 
 export function ComingSoon() {
   return (
-    <main className="grid min-h-dvh grid-cols-1 lg:grid-cols-2">
+    <>
+      <IntroVideo />
+      <main className="grid min-h-dvh grid-cols-1 lg:grid-cols-2">
       <section
         aria-label="Sovrano Kitchen"
         className="relative flex min-h-[62svh] items-center justify-center bg-gradient-to-b from-white to-ivory px-6 py-14 lg:min-h-dvh lg:bg-gradient-to-br"
@@ -112,5 +115,6 @@ export function ComingSoon() {
         </footer>
       </section>
     </main>
+    </>
   );
 }
